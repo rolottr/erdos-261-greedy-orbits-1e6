@@ -1,0 +1,14 @@
+name = "fold261"
+version = "0.2.0"
+defaultTargets = ["Fold261", "Third"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "Fold261"
+
+[[lean_lib]]
+name = "Third"

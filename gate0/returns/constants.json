@@ -1,0 +1,13 @@
+{
+  "constants": {
+    "gap": 12,
+    "graphs": 1078,
+    "odd": 15,
+    "prefix": 16,
+    "rows": 214,
+    "splices": 51,
+    "starts": 20
+  },
+  "script": "verify.py",
+  "script_sha256": "23cb024737602dbf284a6c0f86b90d141e3e00c26c9b21691b7d104be2d44d44"
+}

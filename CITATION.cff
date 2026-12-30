@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the proofs or computations."
+title: "Erdős #261 — Greedy orbits and Lean reductions for continuum representations"
+version: "0.2.0"
+authors:
+  - given-names: Nicolas Fernando
+    family-names: Martini
+    email: nmartini.dev@gmail.com
+repository-code: "https://github.com/rolottr/erdos-261-greedy-orbits-1e6"

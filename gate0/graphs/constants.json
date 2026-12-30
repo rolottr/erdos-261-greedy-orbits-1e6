@@ -1,0 +1,25 @@
+{
+  "constants": {
+    "fiber_max_r": 7,
+    "graph_edges_checked": 1020,
+    "graph_n": 300,
+    "max_ap_both_300": 3,
+    "max_peel_q1_300": 5,
+    "phi12_im_1_1": 224,
+    "phi12_im_1_3": 359,
+    "phi12_im_1_5": 430,
+    "phi12_im_2_3": 440,
+    "phi_max_h": 12,
+    "q1_coalesced_200": 200,
+    "q1_splits_60k": 10,
+    "split_bl_hits_50": 4,
+    "split_max_a": 50,
+    "split_max_gap_50": 382,
+    "trade_patterns_checked": 2186,
+    "trades_verified": 65,
+    "xcheck_rows_d": 214,
+    "xcheck_rows_uniq": 195
+  },
+  "script": "verify.py",
+  "script_sha256": "aa7b4e522361a5357f0f852fd8a49098735e33791d37e84485afa1ed821082df"
+}

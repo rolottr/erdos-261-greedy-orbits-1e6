@@ -1,0 +1,10 @@
+Copyright 2026 Nicolas Fernando Martini <nmartini.dev@gmail.com>
+
+All rights reserved in original material.
+
+The representation predicate and the conclusion of the reduction in
+lean/Fold261.lean are drawn from FormalConjectures/ErdosProblems/261.lean,
+copyright 2026 The Formal Conjectures Authors, under the Apache License,
+Version 2.0. The predicate is reproduced verbatim. The reduction adds
+an explicit hypothesis and a local proof. See LICENSE-APACHE for the
+license covering that material.

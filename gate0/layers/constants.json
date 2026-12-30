@@ -1,0 +1,22 @@
+{
+  "constants": {
+    "band": 11,
+    "binary": 65535,
+    "carries": 520,
+    "common": 219,
+    "depth": 2,
+    "exponent": "145/568",
+    "first": 753,
+    "histograms": 2040,
+    "layers": 22,
+    "limit": 2000,
+    "mask": "0x7b837b937b837bb37b837b937b837b73",
+    "recurrences": 4,
+    "run": 5,
+    "screens": 29638,
+    "second": 722,
+    "zeros": 50
+  },
+  "script": "verify.py",
+  "script_sha256": "103694242edd5e97a37fe27c7d71129f4df634eb5ddbccdf6e9133ad9f69cd6f"
+}
